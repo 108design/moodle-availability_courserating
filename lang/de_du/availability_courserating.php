@@ -29,6 +29,6 @@
 
 $string['getdescription'] = 'Du hast diesen Kurs bewertet.';
 $string['getdescriptionnot'] = 'Du hast diesen Kurs <b>nicht</b> bewertet.';
-$string['missing'] = '(Bitte wählst du, ob der Kurs bewertet sein muss oder nicht.)';
+$string['missing'] = '(Bitte wähle, ob der Kurs bewertet sein muss oder nicht.)';
 $string['requires_completed'] = 'Du hast diesen Kurs bewertet';
 $string['requires_notcompleted'] = 'Du hast diesen Kurs <b>nicht</b> bewertet';

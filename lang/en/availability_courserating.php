@@ -30,7 +30,7 @@
 $string['description'] = 'Allow only students who have already rated this course (or have not rated it yet).';
 $string['getdescription'] = 'You rated this course.';
 $string['getdescriptionnot'] = 'You did <b>not</b> rate this course.';
-$string['missing'] = '(Please choose whether the course must be rated or not)';
+$string['missing'] = '(Choose whether the course must be rated or not)';
 $string['pluginname'] = 'Restriction by course rating';
 $string['privacy:metadata'] = 'The course rated availability plugin does not store any personal data.';
 $string['requires_completed'] = 'You rated this course';

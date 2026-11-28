@@ -33,6 +33,6 @@ $plugin->component = 'availability_courserating';
 $plugin->requires = 2024100700;
 $plugin->maturity = MATURITY_STABLE;
 $plugin->supported = [405, 500];
-$plugin->release = '1.5.0';
-$plugin->version = 2026112701;
+$plugin->release = '1.6.0';
+$plugin->version = 2026112800;
 $plugin->dependencies = ['tool_courserating' => ANY_VERSION];
